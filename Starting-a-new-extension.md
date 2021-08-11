@@ -1,4 +1,3 @@
-# Starting a new extension
 ## 1. Installing Node.js and package manager
 ### Option 1: Download from site
 Download and install a version of [Node.js](https://nodejs.org/en/download/) for your system
