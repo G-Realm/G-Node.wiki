@@ -46,7 +46,7 @@ $ cd [path-of-created-folder]
 ```
 Example:
 ```
-$ cd C:\Users\jonas\Documents\MyExtension
+$ cd C:\Users\WiredSpast\Documents\MyExtension
 ``` 
 ### Initializing a new project
 With the command window set to the new folder run the following command to initialize a new project
