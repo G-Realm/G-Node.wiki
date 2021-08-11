@@ -61,4 +61,4 @@ Run the following command
 $ npm install gnode-api
 ```
 
-Now you are all set up to begin creating you're extension
+Now you are all set up to [begin creating you're extension](https://github.com/WiredSpast/G-Node/wiki/Extension-base)
