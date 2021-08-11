@@ -60,5 +60,7 @@ Run the following command
 ```
 $ npm install gnode-api
 ```
+## 5. Create a javascript file
+Create the file index.js inside of the folder
 
-Now you are all set up to [begin creating you're extension](https://github.com/WiredSpast/G-Node/wiki/Extension-base)
+Now you are all set to begin [creating you're extension](https://github.com/WiredSpast/G-Node/wiki/Extension-base)
