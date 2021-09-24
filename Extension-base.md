@@ -16,9 +16,9 @@ const { Extension, HPacket } = require('gnode-api');
 ```
 ## 2. Create an extensionInfo object
 ### Option 1: Use the package.json as the extensionInfo
-The package.json file was created during the [project initialization](cd C:\Users\jonas\Documents\MyExtension)
+The package.json file was created during the project initialization
 ```js
-const extensionInfo = require('./package.json';
+const extensionInfo = require('./package.json');
 ```
 ### Option 2: Create an object containing 'name', 'description', 'version' and 'author'
 ```js
