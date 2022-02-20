@@ -44,7 +44,7 @@ G-Node is written using ES modules, so the easiest way to use G-Node in your pro
 In Node.js you can use a package installed with npm as a library in the following way:
 ### Option 1: Import the entire package
 ```js
-import GNode from 'gnode-api';
+import * as GNode from 'gnode-api';
 ```
 You can access a component in the following way: 
 ```js
